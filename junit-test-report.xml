@@ -1,0 +1,54 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="1" time="35.46375699999992">
+<testsuite name="Chapter05\06_fixtures.spec.ts" timestamp="2026-12-07T16:15:27.942Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="32.064" errors="1">
+<testcase name="POM" classname="Chapter05\06_fixtures.spec.ts" time="32.064">
+<system-out>
+<![CDATA[Global before is running...
+Global afterEach is running...
+
+[[ATTACHMENT|test-results\Chapter05-06_fixtures-POM-Google-Chrome\video.webm]]
+
+[[ATTACHMENT|test-results\Chapter05-06_fixtures-POM-Google-Chrome\error-context.md]]
+
+[[ATTACHMENT|test-results\Chapter05-06_fixtures-POM-Google-Chrome\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded." type="Error">
+<![CDATA[  [Google Chrome] › Chapter05\06_fixtures.spec.ts:13:1 › POM ───────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('#_woEWa6L0Fqe_seMPrLz18Qo_78')
+
+
+       at ..\src\Pages\Homepage.ts:29
+
+      27 |
+      28 |     async searchWithKeywords (keywords:string) {
+    > 29 |         await this.searchTextbox.click();
+         |                                  ^
+      30 |         await this.searchTextbox.fill(keywords);
+      31 |         await this.searchTextbox.press('Enter');
+      32 |     }    
+        at Homepage.searchWithKeywords (C:\Users\HP\Moorthyplaywright\src\Pages\Homepage.ts:29:34)
+        at C:\Users\HP\Moorthyplaywright\tests\Chapter05\06_fixtures.spec.ts:19:20
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\Chapter05-06_fixtures-POM-Google-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\Chapter05-06_fixtures-POM-Google-Chrome\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\Chapter05-06_fixtures-POM-Google-Chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\Chapter05-06_fixtures-POM-Google-Chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+</testsuites>
