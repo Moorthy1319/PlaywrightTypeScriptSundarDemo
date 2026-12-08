@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('test', {tag:['@PlaywrightwithJenkins']} , async ({ page }) => {
+test('testjenkins', {tag:['@PlaywrightwithJenkins']} , async ({ page }) => {
   await page.goto('https://www.youtube.com/');
   await page.getByRole('combobox', { name: 'Search' }).click();
   await page.getByRole('combobox', { name: 'Search' }).click();
