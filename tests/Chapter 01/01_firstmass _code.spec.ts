@@ -1,7 +1,7 @@
 import {test,expect} from '@playwright/test';
 
 //write the test
-test('you tube log in',{ tag: ['@PlaywrightwithJenkins']} async ({ page }) => {
+test('you tube log in', { tag: ['@PlaywrightwithJenkins'] }, async ({ page }) => {
 
 //Navigate to URL
 await page.goto('https://www.youtube.com/');

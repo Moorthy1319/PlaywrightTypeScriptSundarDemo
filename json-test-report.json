@@ -1,6 +1,12 @@
 {
   "config": {
-    "argv": [],
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\HP\\Moorthyplaywright\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--grep",
+      "PlaywrightwithJenkins"
+    ],
     "configFile": "C:\\Users\\HP\\Moorthyplaywright\\playwright.config.ts",
     "rootDir": "C:/Users/HP/Moorthyplaywright/tests",
     "failOnFlakyTests": false,
@@ -13,7 +19,7 @@
     "grepInvert": null,
     "maxFailures": 0,
     "metadata": {
-      "actualWorkers": 1
+      "actualWorkers": 2
     },
     "preserveOutput": "always",
     "projects": [
@@ -22,7 +28,7 @@
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 1
+          "actualWorkers": 2
         },
         "id": "Google Chrome",
         "name": "Google Chrome",
@@ -42,7 +48,7 @@
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 1
+          "actualWorkers": 2
         },
         "name": "Google Chrome",
         "testDir": "C:\\Users\\HP\\Moorthyplaywright\\tests",
@@ -54,11 +60,7 @@
           "headless": false,
           "testIdAttribute": "class",
           "video": "on",
-          "trace": {
-            "mode": "on",
-            "sources": false,
-            "live": true
-          },
+          "trace": "off",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
           "viewport": {
             "width": 1280,
@@ -111,23 +113,25 @@
     },
     "shard": null,
     "tags": [],
-    "updateSnapshots": "missing",
-    "updateSourceMethod": "3way",
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
     "version": "1.65.1",
     "workers": 2,
     "webServer": null
   },
   "suites": [
     {
-      "title": "Chapter05\\06_fixtures.spec.ts",
-      "file": "Chapter05/06_fixtures.spec.ts",
+      "title": "Chapter 01\\01_firstmass _code.spec.ts",
+      "file": "Chapter 01/01_firstmass _code.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "POM",
+          "title": "you tube log in",
           "ok": false,
-          "tags": [],
+          "tags": [
+            "PlaywrightwithJenkins"
+          ],
           "tests": [
             {
               "timeout": 30000,
@@ -140,7 +144,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "timedOut",
-                  "duration": 32064,
+                  "duration": 31431,
                   "error": {
                     "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
                     "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
@@ -151,40 +155,28 @@
                     },
                     {
                       "location": {
-                        "file": "C:\\Users\\HP\\Moorthyplaywright\\src\\Pages\\Homepage.ts",
-                        "column": 34,
-                        "line": 29
+                        "file": "C:\\Users\\HP\\Moorthyplaywright\\tests\\Chapter 01\\01_firstmass _code.spec.ts",
+                        "column": 103,
+                        "line": 17
                       },
-                      "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#_woEWa6L0Fqe_seMPrLz18Qo_78')\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\src\\Pages\\Homepage.ts:29\n\n \u001b[90m 27 |\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36masync\u001b[39m searchWithKeywords (keywords\u001b[33m:\u001b[39mstring) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39msearchTextbox\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39msearchTextbox\u001b[33m.\u001b[39mfill(keywords)\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39msearchTextbox\u001b[33m.\u001b[39mpress(\u001b[32m'Enter'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 32 |\u001b[39m     }    \n\u001b[2m    at Homepage.searchWithKeywords (C:\\Users\\HP\\Moorthyplaywright\\src\\Pages\\Homepage.ts:29:34)\u001b[22m\n\u001b[2m    at C:\\Users\\HP\\Moorthyplaywright\\tests\\Chapter05\\06_fixtures.spec.ts:19:20\u001b[22m"
+                      "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Thendral varala vanthu ilai0909 Vandhu Video Song |' }).first()\u001b[22m\n\n\n \u001b[90m 15 |\u001b[39m\n \u001b[90m 16 |\u001b[39m \u001b[90m//click the video\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 17 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Thendral varala vanthu ilai0909 Vandhu Video Song |'\u001b[39m })\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 18 |\u001b[39m\n \u001b[90m 19 |\u001b[39m\n \u001b[90m 20 |\u001b[39m\n\u001b[2m    at C:\\Users\\HP\\Moorthyplaywright\\tests\\Chapter 01\\01_firstmass _code.spec.ts:17:103\u001b[22m"
                     }
                   ],
-                  "stdout": [
-                    {
-                      "text": "Global before is running...\n"
-                    },
-                    {
-                      "text": "Global afterEach is running...\n"
-                    }
-                  ],
+                  "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-07T16:15:28.570Z",
+                  "startTime": "2026-12-08T15:20:24.336Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "C:\\Users\\HP\\Moorthyplaywright\\test-results\\Chapter05-06_fixtures-POM-Google-Chrome\\video.webm"
+                      "path": "C:\\Users\\HP\\Moorthyplaywright\\test-results\\Chapter 01-01_firstmass _code-you-tube-log-in-Google-Chrome\\video.webm"
                     },
                     {
                       "name": "error-context",
                       "contentType": "text/markdown",
-                      "path": "C:\\Users\\HP\\Moorthyplaywright\\test-results\\Chapter05-06_fixtures-POM-Google-Chrome\\error-context.md"
-                    },
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "C:\\Users\\HP\\Moorthyplaywright\\test-results\\Chapter05-06_fixtures-POM-Google-Chrome\\trace.zip"
+                      "path": "C:\\Users\\HP\\Moorthyplaywright\\test-results\\Chapter 01-01_firstmass _code-you-tube-log-in-Google-Chrome\\error-context.md"
                     }
                   ]
                 }
@@ -192,9 +184,80 @@
               "status": "unexpected"
             }
           ],
-          "id": "54ec8717b1f4b3fa8372-02c6326b07cd36225dfa",
-          "file": "Chapter05/06_fixtures.spec.ts",
-          "line": 13,
+          "id": "b85ee49ff9eefff25cdb-e78d6ccae640aadecbd3",
+          "file": "Chapter 01/01_firstmass _code.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "Chapter 01\\02_you_will_get_the_job_soon.spec.ts",
+      "file": "Chapter 01/02_you_will_get_the_job_soon.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "testjenkins",
+          "ok": false,
+          "tags": [
+            "PlaywrightwithJenkins"
+          ],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "Google Chrome",
+              "projectName": "Google Chrome",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "timedOut",
+                  "duration": 30327,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\HP\\Moorthyplaywright\\tests\\Chapter 01\\02_you_will_get_the_job_soon.spec.ts",
+                        "column": 58,
+                        "line": 8
+                      },
+                      "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'View Channel' })\u001b[22m\n\n\n \u001b[90m  6 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'combobox'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Search'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m  7 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'combobox'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Search'\u001b[39m })\u001b[33m.\u001b[39mfill(\u001b[32m'ilaya'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  8 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'View Channel'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'tab'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Playlists'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Ilaiyaraaja Background Scores'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\Users\\HP\\Moorthyplaywright\\tests\\Chapter 01\\02_you_will_get_the_job_soon.spec.ts:8:58\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T15:20:24.346Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\HP\\Moorthyplaywright\\test-results\\Chapter 01-02_you_will_get_the_job_soon-testjenkins-Google-Chrome\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\HP\\Moorthyplaywright\\test-results\\Chapter 01-02_you_will_get_the_job_soon-testjenkins-Google-Chrome\\error-context.md"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "8bc3fd9a37ce9f1c4505-c11c07ec29f8f7b2a629",
+          "file": "Chapter 01/02_you_will_get_the_job_soon.spec.ts",
+          "line": 3,
           "column": 1
         }
       ]
@@ -202,11 +265,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-07T16:15:27.363Z",
-    "duration": 35463.756999999925,
+    "startTime": "2026-12-08T15:20:23.668Z",
+    "duration": 33102.285,
     "expected": 0,
     "skipped": 0,
-    "unexpected": 1,
+    "unexpected": 2,
     "flaky": 0
   }
 }
